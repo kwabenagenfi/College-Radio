@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# College Radio
 
-## Getting Started
+**College Radio is a music playlist converter and local-event discovery product** — built to make sharing music across platforms effortless, and to connect listeners to the live music happening around them.
 
-First, run the development server:
+## What it does
+
+- **Music Playlist Converter** — convert playlists between **Apple Music and Spotify** with **one tap**, instead of rebuilding them track by track.
+- **Playlist parsing backend** — a Python backend parses playlist data (tracks, ordering, and metadata) so a playlist can be matched and recreated on the other platform.
+- **Mobile-first experience** — a React Native app puts conversion, sharing, and discovery in one place on the phone.
+- **Local-event discovery & ticketing** — surface nearby live events and help listeners discover shows and get tickets, closing the loop from playlist to in-person music.
+
+## Why
+
+Playlists are how people share taste, but they are locked inside whichever streaming platform they were made on. College Radio removes that friction: one tap moves a playlist across platforms, and local-event discovery turns listening into going out.
+
+## Competitive research
+
+College Radio was shaped by competitive research into social music products including **Airbuds** and **AirbudFM** — studying how they handle listening activity, social sharing, and discovery, and where a playlist-first, event-connected product can do better.
+
+## Traction & origin
+
+College Radio grew out of live DJ and production work in **Beverly Hills** for my cousin **Amare**, where streams drew **~2,000 viewers per stream**. That audience — people who showed up live to hear what was playing — is the community College Radio is built for: discover music, convert and share playlists, and find the next local event.
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Mobile app | React Native |
+| Backend | Python (playlist parsing & conversion) |
+| Web presence (this repo) | Next.js, React, TypeScript |
+| Platforms | Apple Music API, Spotify API |
+
+## This repository
+
+This repo contains the College Radio web presence, built with Next.js and TypeScript.
+
+### Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev    # development server
+npm run build  # production build
+npm run start  # start production server
+npm run lint   # lint
+```
 
-## Learn More
+## Status
 
-To learn more about Next.js, take a look at the following resources:
+College Radio is a passion project currently on pause while I build [Phomin](https://github.com/kwabenagenfi) — and one I may return to.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by [Kobe Kwabena Genfi](https://github.com/kwabenagenfi) · [kwabehagenfi.com](https://kwabehagenfi.com)
